@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Industry 4.0 Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <h2 style="text-align:center; color:#0056b3; margin-bottom:1rem;">Industry 4.0 Tracker</h2>
+        
+        <div class="auth-tabs">
+            <button id="loginTabBtn" class="active-tab">Login</button>
+            <button id="signupTabBtn">Sign Up</button>
+        </div>
+        
+        <!-- Login Form -->
+        <form id="loginForm" class="auth-form">
+            <div class="form-group">
+                <label for="loginUsername">Username:</label>
+                <input type="text" id="loginUsername" required placeholder="Enter username">
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password:</label>
+                <input type="password" id="loginPassword" required placeholder="Enter password">
+            </div>
+            <button type="submit" class="submit-btn">Login</button>
+        </form>
+
+        <!-- Signup Form -->
+        <form id="signupForm" class="auth-form hidden">
+            <div class="form-group">
+                <label for="signupUsername">New Username:</label>
+                <input type="text" id="signupUsername" required placeholder="Choose username">
+            </div>
+            <div class="form-group">
+                <label for="signupPassword">New Password:</label>
+                <input type="password" id="signupPassword" required placeholder="Choose password">
+            </div>
+            <button type="submit" class="submit-btn" style="background-color:#17a2b8;">Sign Up</button>
+        </form>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

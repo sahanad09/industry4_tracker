@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js for easy charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-nav">
+            <h1>Analytics Dashboard</h1>
+            <nav>
+                <a href="tracker.html" class="nav-link">Tracker</a>
+                <a href="dashboard.html" class="nav-link active-link">Analytics Dashboard</a>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="dashboard-stats">
+            <h2>Overview</h2>
+            <div class="stat-box">
+                <h3>Total Ideas Logged</h3>
+                <p id="totalIdeasCount" style="font-size: 2.5rem; color: #28a745; font-weight: bold;">0</p>
+            </div>
+        </section>
+
+        <section class="dashboard-charts">
+            <h2>Ideas by Category</h2>
+            <div class="chart-container" style="max-width: 600px; margin: 0 auto;">
+                <canvas id="categoryChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
